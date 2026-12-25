@@ -30,6 +30,10 @@ The decision search is unrolled by depth: a small template below is
 expanded into k nested loops (one per subset chosen) and compiled once
 per k, which removes per-node function-call overhead in Python.  The
 template is fixed text in this file; only the depth varies.
+
+Input/output follow the kit: read the single .in file in
+MAKEFUN_INPUT_DIR (default /input), write the matching .out file in
+MAKEFUN_OUTPUT_DIR (default /output), one answer per line.
 """
 
 import os
